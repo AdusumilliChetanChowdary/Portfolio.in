@@ -84,8 +84,8 @@ techniques to agricultural crop yield prediction.
 ✔️ Education
 ✔️ Online Certification
 ✔️ Experience
-✔️ Projects
 ✔️ Paper Publications
+✔️ Projects
 ✔️ Skills
 ✔️ Resume
 ✔️ Contact Info
