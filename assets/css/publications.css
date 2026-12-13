@@ -1,0 +1,23 @@
+/* Publications: styles scoped to this section only. */
+#publications .publication-list { display:grid; gap:24px; }
+#publications .publication-card { min-width:0; background:#09203a; border:1px solid #38536b; border-radius:12px; padding:clamp(18px,3vw,32px); color:#dee2e6; }
+#publications .publication-topline { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:18px; }
+#publications .publication-status { color:#8bedad; background:#153c32; border:1px solid #2b5b48; border-radius:999px; padding:3px 12px; font-size:13px; font-weight:600; }
+#publications svg { width:21px; height:21px; flex:none; }
+#publications .publication-book { color:#a8bfd4; display:flex; }
+#publications .publication-card h3 { color:#f5f7fa; font-size:clamp(19px,2.2vw,26px); font-weight:700; line-height:1.4; margin:0 0 12px; overflow-wrap:anywhere; }
+#publications .publication-meta { color:#b9c9da; font-size:14px; line-height:1.6; margin:0 0 5px; }
+#publications .publication-body { border-top:1px solid #38536b; margin-top:22px; padding-top:22px; }
+#publications .publication-body h4 { font-size:18px; font-weight:700; color:#f5f7fa; margin:0 0 12px; }
+#publications .publication-body p { font-size:16px; line-height:1.8; color:#dbe5ef; margin:0 0 18px; }
+#publications .publication-tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+#publications .publication-tags span { font-size:13px; font-weight:600; padding:5px 11px; border-radius:999px; background:#19344d; color:#dee9f5; }
+#publications .publication-actions { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+#publications .publication-actions a { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:9px; text-align:center; min-height:76px; padding:14px 8px; border-radius:8px; background:#1a354e; border:1px solid #405d75; color:#f5f7fa; font-size:14px; font-weight:600; line-height:1.4; transition:background .2s,border-color .2s; }
+#publications .publication-actions a:hover,#publications .publication-actions a:focus-visible { background:#214866; border-color:#8bedad; color:#fff; text-decoration:none; }
+#publications .publication-actions a:focus-visible { outline:2px solid #8bedad; outline-offset:3px; }
+@media(max-width:575px) { #publications .publication-actions { grid-template-columns:1fr; gap:9px; } #publications .publication-actions a { flex-direction:row; min-height:48px; } #publications .publication-body p { font-size:15px; } }
+
+/* Unpublished research: distinct red status and single paper link. */
+#publications .publication-status.unpublished { color:#ff9696; background:#431f2b; border-color:#87404b; }
+#publications .publication-actions-single { grid-template-columns:1fr; }

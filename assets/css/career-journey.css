@@ -1,0 +1,316 @@
+/* Public, read-only career roadmap. Scoped to the Experience section. */
+#exprience > .container{
+  width:100%;
+  max-width:none;
+  padding-left:16px;
+  padding-right:16px;
+}
+#exprience .career-journey{
+  background:transparent;color:#f4f7fb;
+  margin:0;
+  font-family:inherit;
+  line-height:1.45;
+  text-align:left
+}
+.career-journey *{
+  box-sizing:border-box
+}
+.career-journey .cj-scroll{
+  overflow-x:auto;
+  max-width:100%;
+  padding:0 8px 16px;
+  scrollbar-color:#50677c transparent
+}
+.career-journey .stage{
+  /* Manual frame zoom: 100 = normal, 50 = half, 125 = larger.
+     Use a number WITHOUT a % sign. Browser zoom also works normally.
+     Fixed CSS-pixel reference prevents viewport width from cancelling browser zoom. */
+  --experience-zoom: 100;
+  position: relative;
+  width: 1200px; /* fallback */
+  width: calc(12px * var(--experience-zoom) * var(--cj-width-factor, 1));
+  /* Typography and logos keep their original size as the canvas widens. */
+  --cj-unit: calc(1cqw / var(--cj-width-factor, 1));
+  max-width:none;
+  min-width:0;
+  margin:auto;
+  container-type:inline-size;
+  isolation:isolate
+}
+.career-journey .road{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:none
+}
+.career-journey .cj-card{
+  position:absolute;
+  background:#09203a;
+  border:1px solid #38536b;
+  border-radius:calc(.5 * var(--cj-unit));
+  box-shadow:0 calc(.4 * var(--cj-unit)) calc(.8 * var(--cj-unit)) #0005;
+  padding:calc(2 * var(--cj-unit));
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  overflow-wrap:anywhere;
+  margin:0
+}
+#exprience .cj-card h3{
+  font-family:inherit;
+  font-size:calc(2.13 * var(--cj-unit));
+  letter-spacing:-.025em;
+  margin:0 0 calc(1.5 * var(--cj-unit));
+  line-height:1.2;
+  font-weight:700;
+  color:#f6f8fc
+}
+.career-journey .company{
+  display:flex;
+  align-items:center;
+  gap:calc(1.25 * var(--cj-unit));
+  font-size:calc(2 * var(--cj-unit));
+  line-height:1.25;
+  margin-bottom:calc(.7 * var(--cj-unit));
+  color:#f4f7fb
+}
+.career-journey .logo{
+  width:calc(4.3 * var(--cj-unit));
+  height:calc(4.3 * var(--cj-unit));
+  border:1px solid #58738a;
+  border-radius:50%;
+  background:#17344e;
+  color:#e9f0f7;
+  display:grid;
+  place-items:center;
+  font-size:calc(1.45 * var(--cj-unit));
+  font-weight:700;
+  flex:none
+}
+.career-journey .logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  border-radius:50%
+}
+.career-journey .meta{
+  display:flex;
+  gap:calc(1.15 * var(--cj-unit));
+  align-items:center;
+  color:#c3d1df;
+  font-size:calc(1.78 * var(--cj-unit));
+  line-height:1.45;
+  margin-top:calc(.5 * var(--cj-unit))
+}
+.career-journey .meta svg{
+  width:calc(1.9 * var(--cj-unit));
+  height:calc(1.9 * var(--cj-unit));
+  flex:none;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:1.6;
+  stroke-linecap:round;
+  stroke-linejoin:round
+}
+.career-journey .description{
+  border-top:1px solid #38536b;
+  margin-top:calc(1.1 * var(--cj-unit));
+  padding-top:calc(1 * var(--cj-unit));
+  color:#dbe5ee;
+  font-size:calc(1.72 * var(--cj-unit));
+  line-height:1.5
+}
+.career-journey .description strong{
+  font-weight:600;
+  display:block;
+  margin-bottom:calc(.35 * var(--cj-unit))
+}
+.career-journey .description p{
+  margin:0;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere
+}
+.career-journey .node{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  border:calc(.4 * var(--cj-unit)) solid #888e91;
+  background:linear-gradient(140deg,#fafafa,#d8dddd);
+  box-shadow:0 calc(.28 * var(--cj-unit)) calc(.45 * var(--cj-unit)) #0007;
+  display:grid;
+  place-items:center;
+  z-index:2;
+  font-weight:700;
+  color:#333;
+  font-size:calc(3.2 * var(--cj-unit));
+  line-height:1;
+  pointer-events:none
+}
+.career-journey .future-node{
+  font-size:calc(2.1 * var(--cj-unit))
+}
+.career-journey .future p{
+  font-size:calc(1.85 * var(--cj-unit));
+  line-height:1.5;
+  color:#c3d1df;
+  margin:0 0 calc(.6 * var(--cj-unit))
+}
+@media(max-width:768px){
+  #exprience>.container{padding:18px 12px}.career-journey .cj-scroll{padding:0 4px 12px}
+}
+
+/* Company logos: replace the image file with the actual company logo. */
+.career-journey .company-logo {
+  display: block;
+  width: calc(4.3 * var(--cj-unit));
+  height: calc(4.3 * var(--cj-unit));
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid #58738a;
+  background: #fff;
+  padding: calc(.35 * var(--cj-unit));
+  box-sizing: border-box;
+}
+
+/* Multiple positions at the same company — local timeline inside one road card. */
+#exprience .cj-company-group .company h3 { margin: 0; font-size: calc(2.13 * var(--cj-unit)); }
+.career-journey .cj-role-list { margin-top: calc(1.7 * var(--cj-unit)); }
+.career-journey .cj-role { position: relative; padding: 0 0 calc(1.8 * var(--cj-unit)) calc(2.5 * var(--cj-unit)); }
+.career-journey .cj-role:last-child { padding-bottom: 0; }
+.career-journey .cj-role::before { content: ""; position: absolute; left: calc(.55 * var(--cj-unit)); top: calc(1 * var(--cj-unit)); bottom: calc(-1 * var(--cj-unit)); width: calc(.2 * var(--cj-unit)); background: #58738a; }
+.career-journey .cj-role:last-child::before { display: none; }
+.career-journey .cj-role::after { content: ""; position: absolute; left: 0; top: calc(.65 * var(--cj-unit)); width: calc(1.3 * var(--cj-unit)); height: calc(1.3 * var(--cj-unit)); border-radius: 50%; background: #c5d3df; box-shadow: 0 0 0 calc(.3 * var(--cj-unit)) #09203a; }
+#exprience .cj-role h4 { font-family: inherit; color: #f6f8fc; font-size: calc(1.95 * var(--cj-unit)); line-height: 1.25; margin: 0 0 calc(.5 * var(--cj-unit)); font-weight: 700; }
+.career-journey .cj-role-type { color: #f4f7fb; font-size: calc(1.72 * var(--cj-unit)); }
+.career-journey .cj-role-meta { color: #c3d1df; font-size: calc(1.65 * var(--cj-unit)); line-height: 1.4; }
+.career-journey .cj-role .description { margin-top: calc(.8 * var(--cj-unit)); }
+
+
+/* Mobile only: straight road on the left; all cards on its right.
+   Desktop sizing and winding-road zoom are unchanged. */
+@media (max-width: 768px) {
+  .career-journey .stage { width:100%; max-width:100%; min-width:0; }
+  .career-journey .cj-scroll { overflow-x:hidden; }
+  .career-journey .cj-card { padding:13px; border-radius:6px; box-shadow:0 3px 9px #0005; }
+  #exprience .cj-card h3, #exprience .cj-company-group .company h3 { font-size:18px; line-height:1.25; }
+  #exprience .cj-card h3 { margin-bottom:10px; }
+  #exprience .cj-company-group .company h3 { margin:0; }
+  .career-journey .company { gap:9px; font-size:15px; margin-bottom:7px; }
+  .career-journey .logo, .career-journey .company-logo { width:38px; height:38px; font-size:12px; }
+  .career-journey .company-logo { padding:3px; }
+  .career-journey .meta { gap:8px; font-size:13px; margin-top:4px; }
+  .career-journey .meta svg { width:15px; height:15px; }
+  .career-journey .description { font-size:13px; line-height:1.55; margin-top:10px; padding-top:8px; }
+  .career-journey .description strong { margin-bottom:4px; }
+  .career-journey .node, .career-journey .future-node { font-size:16px; border:2px solid #888e91; box-shadow:0 2px 4px #0007; }
+  .career-journey .future p { font-size:13px; margin-bottom:5px; }
+  .career-journey .cj-role-list { margin-top:14px; }
+  .career-journey .cj-role { padding:0 0 16px 19px; }
+  .career-journey .cj-role::before { left:4px; top:8px; bottom:-8px; width:2px; }
+  .career-journey .cj-role::after { left:0; top:5px; width:10px; height:10px; box-shadow:0 0 0 2px #09203a; }
+  #exprience .cj-role h4 { font-size:16px; margin-bottom:4px; }
+  .career-journey .cj-role-type, .career-journey .cj-role-meta { font-size:13px; }
+  .career-journey .cj-role .description { margin-top:7px; }
+}
+
+/* Future placeholders never appear as actual career milestones. */
+.career-journey .cj-card.future[hidden] { display: none; }
+
+
+/* Experience cards — shared design for individual jobs and grouped roles. */
+.career-journey .cj-card {
+  background: #0c2035;
+  border-color: #314c64;
+  border-radius: calc(1.2 * var(--cj-unit));
+}
+.career-journey .experience-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: calc(.65 * var(--cj-unit)) calc(1 * var(--cj-unit));
+  margin-bottom: calc(1.5 * var(--cj-unit));
+}
+#exprience .experience-heading h3,
+#exprience .experience-heading h4 { margin: 0; }
+.career-journey .experience-date {
+  display: inline-block;
+  max-width: 100%;
+  background: #0b393d;
+  color: #46e68e;
+  border-radius: 99px;
+  padding: calc(.35 * var(--cj-unit)) calc(.8 * var(--cj-unit));
+  font-size: calc(1.15 * var(--cj-unit));
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.career-journey .company { align-items: center; margin-bottom: calc(.6 * var(--cj-unit)); }
+.career-journey .company-logo { border-radius: 50%; }
+.career-journey .company-details { flex: 1; min-width: 0; }
+.career-journey .company-details strong { color: #f4f7fb; font-weight: 600; }
+.career-journey .company-details .meta { font-size: calc(1.4 * var(--cj-unit)); color: #afc7df; gap: calc(.5 * var(--cj-unit)); }
+.career-journey .company-details .meta svg { width: calc(1.45 * var(--cj-unit)); height: calc(1.45 * var(--cj-unit)); }
+.career-journey .experience-label {
+  color: #80b9ff;
+  font-size: calc(1.3 * var(--cj-unit));
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: calc(.85 * var(--cj-unit));
+}
+#exprience .experience-project {
+  color: #f6f8fc;
+  font-size: calc(1.75 * var(--cj-unit));
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 calc(.7 * var(--cj-unit));
+}
+.career-journey .description, .career-journey .experience-technologies {
+  border-top: 1px solid #38536b;
+  margin-top: calc(1.65 * var(--cj-unit));
+  padding-top: calc(1.65 * var(--cj-unit));
+}
+.career-journey .description { line-height: 1.6; }
+.career-journey .experience-tags { display: flex; flex-wrap: wrap; gap: calc(.65 * var(--cj-unit)); }
+.career-journey .experience-tags span {
+  background: #193750;
+  color: #e1edff;
+  padding: calc(.42 * var(--cj-unit)) calc(.75 * var(--cj-unit));
+  border-radius: 7px;
+  font-size: calc(1.2 * var(--cj-unit));
+  line-height: 1.4;
+}
+/* Empty fields are editable in HTML; do not invent skill claims. */
+.career-journey .experience-tags:not(:has(span))::before,
+.career-journey .description p:empty::before {
+  content: 'Not specified';
+  color: #9eb2c5;
+  font-size: calc(1.2 * var(--cj-unit));
+}
+.career-journey .cj-company-group .cj-role-list { border-top: 1px solid #38536b; padding-top: calc(1.6 * var(--cj-unit)); }
+.career-journey .cj-role .experience-heading { margin-bottom: calc(.55 * var(--cj-unit)); }
+.career-journey .cj-role { padding-bottom: calc(2 * var(--cj-unit)); }
+.career-journey .cj-role .description { margin-top: calc(1.15 * var(--cj-unit)); }
+@media (max-width: 768px) {
+  .career-journey .cj-card { border-radius: 12px; }
+  .career-journey .experience-heading { gap: 7px; margin-bottom: 12px; }
+  .career-journey .experience-date { font-size: 11px; padding: 4px 8px; white-space: normal; }
+  .career-journey .company-details .meta { font-size: 12px; gap: 4px; }
+  .career-journey .company-details .meta svg { width: 13px; height: 13px; }
+  .career-journey .company { margin-bottom: 6px; }
+  .career-journey .experience-label { font-size: 12px; margin-bottom: 8px; }
+  #exprience .experience-project { font-size: 15px; margin-bottom: 7px; }
+  .career-journey .description, .career-journey .experience-technologies { margin-top: 14px; padding-top: 13px; }
+  .career-journey .experience-tags { gap: 6px; }
+  .career-journey .experience-tags span { font-size: 11px; padding: 4px 7px; }
+  .career-journey .experience-tags:not(:has(span))::before,
+  .career-journey .description p:empty::before { font-size: 12px; }
+  .career-journey .cj-company-group .cj-role-list { padding-top: 13px; }
+  .career-journey .cj-role .experience-heading { margin-bottom: 6px; }
+  .career-journey .cj-role { padding-bottom: 18px; }
+  .career-journey .cj-role .description { margin-top: 10px; }
+}
