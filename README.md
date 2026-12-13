@@ -1,8 +1,8 @@
 # Adusumilli Chetan Chowdary | Professional Portfolio
 
-[[Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)]
-[[Website shields.io](https://img.shields.io/badge/website-up-yellow)]
-[![Ask Me Anything !](https://img.shields.io/badge/ask%20me-linkedin-1abc9c.svg)]
+[[Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)](https://github.com/AdusumilliChetanChowdary/Portfolio.in/commits/master)
+[[Website shields.io](https://img.shields.io/badge/website-up-yellow)]https://github.com/AdusumilliChetanChowdary/Portfolio.in)
+[[Ask Me Anything !](https://img.shields.io/badge/ask%20me-linkedin-1abc9c.svg)](https://www.linkedin.com/in/adusumilli-chetan-chowdary/)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
