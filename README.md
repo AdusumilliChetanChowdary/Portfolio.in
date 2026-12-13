@@ -68,14 +68,27 @@ techniques to agricultural crop yield prediction.
 | Section | Description |
 | ------- | ----------- |
 | Home | Professional introduction |
-| About | Personal and professional background |
-| Education | Academic qualifications |
+| About | Personal  Interest and professional background |
+| Education | Academic qualifications & Online Learning |
 | Experience | Professional career roadmap |
-| Projects | Software projects and web applications |
+| Projects | Software projects and web applications, apps |
 | Publications | Research papers and publications |
 | Skills | Technical and professional skills |
 | Gallery | Achievements and professional activities |
 | Contact | Professional contact information |
+
+## Sections 📚
+✔️ About
+✔️ Interests
+✔️ Gallery
+✔️ Education
+✔️ Online Certification
+✔️ Experience
+✔️ Projects
+✔️ Paper Publications
+✔️ Skills
+✔️ Resume
+✔️ Contact Info
 
 ## Project Structure
 
@@ -93,14 +106,35 @@ Portfolio/
 ├── README.md
 └── SECURITY.md
 ```
+## Installation & Deployment 📦
 
-## Installation and Usage
+- Clone the repository using GitHub Desktop or the following command:
 
-To view the portfolio locally, download or clone this repository
-and open the `index.html` file in a modern web browser.
+  ```bash
+  git clone https://github.com/AdusumilliChetanChowdary/Portfolio.in.git
+  ```
 
-A local development server, such as the Live Server extension
-in Visual Studio Code, is recommended for development and testing.
+- Open the project folder in Visual Studio Code.
+- Modify the content of `index.html` as required.
+- Customize the website design using the CSS files in `assets/css/`.
+- Add, update, or remove images from the `assets/img/` directory.
+- Update project details, Live Demo links, and GitHub repository links in the Projects section.
+- Update professional experience, skills, publications, and academic information as required.
+- Use the Live Server extension in Visual Studio Code to preview the website locally.
+- Commit and push the updated files to the `main` branch.
+
+### Deployment using GitHub Pages 🚀
+
+- Open the GitHub repository and navigate to **Settings → Pages**.
+- Select **Deploy from a branch** as the deployment source.
+- Select the `main` branch and `/ (root)` directory.
+- Ensure the `.nojekyll` file is present in the repository root.
+- Click **Save** to configure GitHub Pages.
+- Future changes pushed to the `main` branch will be automatically deployed.
+
+### Live Website 🌐
+
+[Visit Professional Portfolio](https://adusumillichetanchowdary.github.io/Portfolio.in/)
 
 ## Browser Compatibility
 
