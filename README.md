@@ -79,15 +79,25 @@ techniques to agricultural crop yield prediction.
 
 ## Sections 📚
 ✔️ About
+
 ✔️ Interests
+
 ✔️ Gallery
+
 ✔️ Education
+
 ✔️ Online Certification
+
 ✔️ Experience
+
 ✔️ Paper Publications
+
 ✔️ Projects
+
 ✔️ Skills
+
 ✔️ Resume
+
 ✔️ Contact Info
 
 ## Project Structure
