@@ -78,6 +78,8 @@ techniques to agricultural crop yield prediction.
 | Contact | Professional contact information |
 
 ## Sections 📚
+✔️ Home
+
 ✔️ About
 
 ✔️ Interests
@@ -109,6 +111,7 @@ Portfolio/
 │   ├── css/
 │   ├── img/
 │   ├── js/
+│   ├── pdfs/
 │   └── vendor/
 │
 ├── index.html
