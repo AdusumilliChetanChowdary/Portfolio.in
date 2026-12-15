@@ -3,8 +3,8 @@
 [![Maintenance](https://img.shields.io/badge/Maintained-Yes-green.svg)](https://github.com/AdusumilliChetanChowdary/Portfolio.in/commits/master)
 [![Website](https://img.shields.io/badge/Website-Portfolio-blue.svg)](https://github.com/AdusumilliChetanChowdary/Portfolio.in)
 [![Ask Me Anything](https://img.shields.io/badge/Ask%20Me-Anything-orange.svg)](https://www.linkedin.com/in/adusumilli-chetan-chowdary/)
-![Version](https://img.shields.io/badge/Version-1.0.0-blue)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](LICENSE)
 
 
